@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>MiniShop - Acer noutbuklari va geyming aksessuarlari onlayn do'koni</title>
+  <meta name="description" content="MiniShop - Acer noutbuklari, Predator geymerlar noutbuklari, Nitro geyming monitorlari va premium kompyuter aksessuarlarining onlayn savdo platformasi. Tez va bepul yetkazish!">
+  <meta name="keywords" content="Acer, Predator, Swift, Aspire, Nitro, noutbuk, monitor, geymer, sichqoncha, klaviatura, onlayn do'kon, SmallTrade, MiniShop, O'zbekiston">
+  <meta name="author" content="Acer Client Team">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MiniShop - Onlayn Texnika Do'koni">
+  <meta property="og:description" content="Acer va Predator noutbuklarini eng hamyonbop narxlarda xarid qiling. O'zbekiston bo'ylab kafolatlangan yetkazib berish!">
+  <meta property="og:image" content="./assets/hero_banner.png">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="MiniShop - Onlayn Texnika Do'koni">
+  <meta property="twitter:description" content="Acer va Predator noutbuklarini eng hamyonbop narxlarda xarid qiling. O'zbekiston bo'ylab kafolatlangan yetkazib berish!">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/profile.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="container navbar">
+      <!-- Logo -->
+      <a href="#/home" class="logo" id="header-logo-link">
+        Mini<span>Shop</span>
+      </a>
+      
+      <!-- Search bar -->
+      <div class="nav-search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="global-search-input" placeholder="Mahsulotlarni qidirish... (Masalan: Predator)" aria-label="Qidiruv">
+      </div>
+      
+      <!-- Nav Menu links -->
+      <ul class="nav-menu">
+        <li class="nav-item active"><a href="#/home">Bosh sahifa</a></li>
+        <li class="nav-item"><a href="#/products">Katalog</a></li>
+        <li class="nav-item"><a href="#/profile">Buyurtmalarim</a></li>
+      </ul>
+      
+      <!-- Header Actions -->
+      <div class="nav-actions">
+        <!-- Cart Icon -->
+        <a href="#/cart" class="nav-btn" id="navbar-cart-trigger" aria-label="Savatcha">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="badge" id="navbar-cart-count" style="display: none;">0</span>
+        </a>
+        
+        <!-- Profile info / Sign-in trigger -->
+        <div id="navbar-auth-indicator">
+          <!-- Dynamically populated from app.js -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hidden SEO Main Heading -->
+  <h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">MiniShop - Acer noutbuklari va kompyuter texnikalari do'koni</h1>
+
+  <!-- SPA Target Viewport -->
+  <main id="app">
+    <!-- Dynamic sections load here -->
+    <div style="display:flex; justify-content:center; align-items:center; height:300px; color:var(--text-secondary);">
+      <div style="text-align:center;">
+        <div style="font-size:2rem; animation: pulse 1.5s infinite;">⌛</div>
+        <p style="margin-top:10px;">Yuklanmoqda...</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#/home" class="logo" style="margin-bottom:20px;">Mini<span>Shop</span></a>
+        <p>MiniShop - bu Acer kompaniyasining O'zbekistondagi norasmiy kichik savdo platformasi loyihasidir. Zamonaviy kompyuterlar, monitorlar va aksessuarlar.</p>
+        <div class="footer-socials">
+          <a href="https://t.me" class="social-icon" aria-label="Telegram" target="_blank" rel="noopener">&#9993;</a>
+          <a href="https://instagram.com" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener">📸</a>
+          <a href="https://facebook.com" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener">👤</a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Kategoriyalar</h4>
+        <ul class="footer-links">
+          <li><a href="#/products?category=laptops">Noutbuklar</a></li>
+          <li><a href="#/products?category=monitors">Monitorlar</a></li>
+          <li><a href="#/products?category=accessories">Aksessuarlar</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Mijozlar uchun</h4>
+        <ul class="footer-links">
+          <li><a href="#/profile">Shaxsiy profil</a></li>
+          <li><a href="#/cart">Savatcha</a></li>
+          <li><a href="#/profile">Buyurtmalar tarixi</a></li>
+          <li><a href="#/admin">Admin Panel</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Aloqa</h4>
+        <p>📍 Toshkent sh., Chilonzor tumani, Bunyodkor ko'chasi 42-uy</p>
+        <p>📞 +998 (71) 123-45-67</p>
+        <p>✉️ support@minishop.uz</p>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 MiniShop. Barcha huquqlar himoyalangan. Loyiha Acer uchun tayyorlandi.</p>
+      <p>Yaratuvchi: Freelance Dasturchi</p>
+    </div>
+  </footer>
+
+  <!-- Application Initialization script module -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
